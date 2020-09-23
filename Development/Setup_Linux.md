@@ -26,10 +26,10 @@ sudo apt update -y && sudo apt upgrade -y
 
 #### Configure building environment
 
-We need to setup cross development environment on Ubuntu along with `CMake with Ninja`, `boost`, `curl` and `git`.
+We need to setup native development environment on Ubuntu along with `CMake with Ninja`, `boost`, `curl`, `git` and `git-lfs`.
 
 ```bash
-sudo apt install build-essential cmake ninja-build git libboost-all-dev curl -y
+sudo apt install build-essential cmake ninja-build git git-lfs libboost-all-dev curl -y
 ```
 
 ### Simple building via Bash
@@ -73,10 +73,10 @@ sudo apt update -y && sudo apt upgrade -y
 
 #### Configure building environment
 
-We need to setup development environment on Ubuntu alone with `CMake with Ninja`, `boost`, `git`and `openssl`.
+We need to setup natice and cross development environment on Ubuntu alone with `CMake with Ninja`, `boost`, `curl`, `git`, `git-lfs`, etc.
 
 ```bash
-sudo apt install build-essential cmake ninja-build libssl-dev openssl git libboost-all-dev crossbuild-essential-armhf crossbuild-essential-arm64 crossbuild-essential-powerpc crossbuild-essential-ppc64el crossbuild-essential-armel crossbuild-essential-s390x crossbuild-essential-amd64 crossbuild-essential-i386 -y
+sudo apt install build-essential cmake ninja-build git git-lfs libboost-all-dev curl crossbuild-essential-armhf crossbuild-essential-arm64 crossbuild-essential-powerpc crossbuild-essential-ppc64el crossbuild-essential-armel crossbuild-essential-s390x crossbuild-essential-amd64 crossbuild-essential-i386 -y
 ```
 
 ### Simple building via Bash

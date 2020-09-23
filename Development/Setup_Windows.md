@@ -19,9 +19,10 @@ We expect for only Windows 10 64bit/Windows Server 2019 support. Hence, these in
 
 ### Git
 
-Please download the latest [`Git`][post-git] and install it on Windows properly.
+Please download the latest [`Git`][post-git], [`Git LFS`][post-git-lfs] and install it on Windows properly.
 
 [post-git]: https://git-scm.com/download/win/
+[post-git-lfs]: https://git-lfs.github.com/
 
 ### MSYS2 with MinGW
 
